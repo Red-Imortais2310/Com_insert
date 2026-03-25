@@ -1,0 +1,11 @@
+# Ignorar arquivos de sistema/IDE
+.DS_Store
+Thumbs.db
+
+# Ignorar pastas de IDE
+.vscode/
+.idea/
+
+# Ignorar logs temporários
+*.log
+
